@@ -1,0 +1,4 @@
+2025-08-22 09:18:50 [log.py:9] [INFO] info消息
+2025-08-22 09:18:50 [log.py:10] [WARNING] warning消息
+2025-08-22 09:18:50 [log.py:11] [ERROR] error消息
+2025-08-22 09:18:50 [log.py:12] [CRITICAL] 致命错误
