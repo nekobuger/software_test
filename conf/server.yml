@@ -1,5 +1,5 @@
 web_server:
-  protocol: https #https协议
-  host: www.weiyun.com #192.168.88.131 #或域名形如tieba.baidu.com
-  port: 443 #https的端口号是443
-  app: /disk #若没有app，值必须写''；如果有app，必须以/开头
+  protocol:  #https协议
+  host:  #192.168.88.131 #或域名形如tieba.baidu.com
+  port:  #https的端口号是443
+  app:  #若没有app，值必须写''；如果有app，必须以/开头
