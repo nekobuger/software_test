@@ -1,0 +1,1628 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Webcalc功能测试报告</title>
+    <meta name="generator" content="HTMLTestRunner0.8.4"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link href="http://libs.baidu.com/bootstrap/3.0.3/css/bootstrap.min.css" rel="stylesheet">
+    <script src="http://libs.baidu.com/jquery/2.0.0/jquery.min.js"></script>
+    <script src="http://libs.baidu.com/bootstrap/3.0.3/js/bootstrap.min.js"></script>
+    
+<style type="text/css" media="screen">
+body        { font-family: Microsoft YaHei,Tahoma,arial,helvetica,sans-serif;padding: 20px; font-size: 100%; }
+table       { font-size: 100%; }
+/* -- heading ---------------------------------------------------------------------- */
+.heading {
+    margin-top: 0ex;
+    margin-bottom: 1ex;
+    width: 50%;
+    height: 230px;
+    float: left;
+}
+.div_a {
+    height:250x;
+}
+.div_r {
+    width: 50%;
+    height:230px;
+    float: right;
+    margin-bottom: 1ex;
+    margin-top: 50px;
+}
+.attribute{
+    font-size: 12px;
+}
+.heading .description {
+    margin-top: 4ex;
+    margin-bottom: 6ex;
+}
+/* -- report ------------------------------------------------------------------------ */
+#total_row  { font-weight: bold; }
+.passCase   { color: #228B22; font-size: 14px}
+.failCase   { color: #d9534f; font-size: 14px}
+.errorCase  { color: #f0ad4e; font-size: 14px}
+.hiddenRow  { display: none; font-size: 14px}
+.testcase   { margin-left: 2em; font-size: 14px}
+</style>
+
+</head>
+<body >
+<div class='div_a'>
+<div class='heading'>
+<h1 style="font-family: Microsoft YaHei">Webcalc功能测试报告</h1>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;测试人员 : </strong> 测试员</p>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;开始时间 : </strong> 2025-08-25 09:25:20</p>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;结束时间 : </strong> 2025-08-25 09:25:36</p>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;总计耗时 : </strong> 16.33s</p>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;测试结果 : </strong> 共 12 条用例，错误 12，通过率 0.00%</p>
+<p class='attribute'><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;测试环境 : </strong> 报告环境描述</p>
+
+<!--p class='attribute'>报告环境描述</p-->
+</div>
+<div class="div_r">
+	<p>
+    <canvas id="canvas_circle"></canvas>
+</p>
+</div>
+</div>
+
+
+<p id='show_detail_line'>
+<a class="btn btn-info" href='javascript:showCase(3)'>展开全部{ 12 }</a>
+<a class="btn btn-primary" href='javascript:showCase(4)'>折叠全部</a>
+<a class="btn btn-success" href='javascript:showCase(0)'>通过{ 0 }</a>
+<a class="btn btn-danger" href='javascript:showCase(1)'>失败{ 0 }</a>
+<a class="btn btn-warning" href='javascript:showCase(2)'>错误{ 12 }</a>
+</p>
+<table id='result_table' class="table table-condensed table-bordered table-hover" width="100%">
+<colgroup>
+<col align='left' />
+<col align='right' />
+<col align='right' />
+<col align='right' />
+<col align='right' />
+<col align='right' />
+</colgroup>
+<tr id='header_row' class="text-center active" style="font-weight: bold;font-size: 16px;">
+    <td width="28%">模块.类.测试用例</td>
+    <td width="7%">总计</td>
+    <td width="7%">通过</td>
+    <td width="7%">失败</td>
+    <td width="7%">错误</td>
+    <td width="16%">查看详情</td>
+    <td width="28%">截图</td>
+</tr>
+
+<tr class='warning' style="font-size:14px">
+    <td width="28%">test_calc.Calc</td>
+    <td class="text-center" width="7%">12</td>
+    <td class="text-center" style="color:#228B22" width="7%">0</td>
+    <td class="text-center" style="color:#D2322D" width="7%">0</td>
+    <td class="text-center" style="color:#FF8C00" width="7%">12</td>
+    <td class="text-center" width="16%"><a href="javascript:showClassDetail('c1',12)" class="detail" id='c1'>展开</a></td>
+	<td class="text-center" width="28%">断言和错误截图</td>
+</tr>
+
+<tr id='et1_1' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_01</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_1' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_1'>错误</button>
+    <div id='div_et1_1' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_1' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_1' style="font-size: 14px;">错误</button>
+    <div id='div_et1_1' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:32,305 [page.py:94] [INFO] 打开网址https://www.weiyun.com:443
+2025-08-25 09:25:34,347 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.139); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c20a]
+	(No symbol) [0x0x7ff6fb858345]
+	(No symbol) [0x0x7ff6fb87d024]
+	(No symbol) [0x0x7ff6fb8f24e5]
+	(No symbol) [0x0x7ff6fb91294d]
+	(No symbol) [0x0x7ff6fb8eabc3]
+	(No symbol) [0x0x7ff6fb8b3de1]
+	(No symbol) [0x0x7ff6fb8b4b73]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	GetHandleVerifier [0x0x7ff6fbad93d4+114244]
+	GetHandleVerifier [0x0x7ff6fbad9589+114681]
+	GetHandleVerifier [0x0x7ff6fbac0068+10968]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.139); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c20a]
+	(No symbol) [0x0x7ff6fb858345]
+	(No symbol) [0x0x7ff6fb87d024]
+	(No symbol) [0x0x7ff6fb8f24e5]
+	(No symbol) [0x0x7ff6fb91294d]
+	(No symbol) [0x0x7ff6fb8eabc3]
+	(No symbol) [0x0x7ff6fb8b3de1]
+	(No symbol) [0x0x7ff6fb8b4b73]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	GetHandleVerifier [0x0x7ff6fbad93d4+114244]
+	GetHandleVerifier [0x0x7ff6fbad9589+114681]
+	GetHandleVerifier [0x0x7ff6fbac0068+10968]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_2' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_02</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_2' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_2'>错误</button>
+    <div id='div_et1_2' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_2' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_2' style="font-size: 14px;">错误</button>
+    <div id='div_et1_2' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,454 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,455 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_3' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_03</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_3' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_3'>错误</button>
+    <div id='div_et1_3' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_3' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_3' style="font-size: 14px;">错误</button>
+    <div id='div_et1_3' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,458 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,459 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_4' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_04</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_4' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_4'>错误</button>
+    <div id='div_et1_4' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_4' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_4' style="font-size: 14px;">错误</button>
+    <div id='div_et1_4' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,462 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,463 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_5' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_05</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_5' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_5'>错误</button>
+    <div id='div_et1_5' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_5' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_5' style="font-size: 14px;">错误</button>
+    <div id='div_et1_5' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,465 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,467 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_6' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_06</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_6' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_6'>错误</button>
+    <div id='div_et1_6' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_6' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_6' style="font-size: 14px;">错误</button>
+    <div id='div_et1_6' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,469 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,471 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_7' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_07</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_7' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_7'>错误</button>
+    <div id='div_et1_7' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_7' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_7' style="font-size: 14px;">错误</button>
+    <div id='div_et1_7' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,474 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,475 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_8' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_08</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_8' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_8'>错误</button>
+    <div id='div_et1_8' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_8' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_8' style="font-size: 14px;">错误</button>
+    <div id='div_et1_8' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,478 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,479 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_9' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_09</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_9' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_9'>错误</button>
+    <div id='div_et1_9' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_9' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_9' style="font-size: 14px;">错误</button>
+    <div id='div_et1_9' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,482 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,483 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_10' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_10</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_10' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_10'>错误</button>
+    <div id='div_et1_10' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_10' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_10' style="font-size: 14px;">错误</button>
+    <div id='div_et1_10' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,486 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,488 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_11' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_11</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_11' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_11'>错误</button>
+    <div id='div_et1_11' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_11' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_11' style="font-size: 14px;">错误</button>
+    <div id='div_et1_11' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,490 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,491 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='et1_12' class='none'>
+    <td class='errorCase' width="28%"><div class='testcase'>test_calc.Calc.test_calc_12</div></td>
+    <td colspan='5' align='center' width="44%">
+    <!--默认收起output信息
+    <button id='btn_et1_12' type="button"  class="btn-xs collapsed" data-toggle="collapse" data-target='#div_et1_12'>错误</button>
+    <div id='div_et1_12' class="collapse">  -->
+    <!-- 默认展开output信息-->
+    <button id='btn_et1_12' type="button" class="btn-xs" data-toggle="collapse" data-target='#div_et1_12' style="font-size: 14px;">错误</button>
+    <div id='div_et1_12' class="collapse in">
+    <pre style="text-align:left; font-size:14px">
+    
+2025-08-25 09:25:34,494 [page.py:96] [ERROR] 打开网址https://www.weiyun.com:443出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+2025-08-25 09:25:34,494 [page.py:392] [ERROR] 获取"calc_page"页面中"加数1"的文本出错：&lt;class 'selenium.common.exceptions.InvalidSessionIdException'&gt; Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+Traceback (most recent call last):
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 357, in get_text
+    element = self.wait_element(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 418, in wait_element
+    return WebDriverWait(self.browser, timeout, poll_frequency).until(expected_conditions.presence_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fbad0c85+79605]
+	GetHandleVerifier [0x0x7ff6fbad0ce0+79696]
+	(No symbol) [0x0x7ff6fb86c03c]
+	(No symbol) [0x0x7ff6fb8b2f0f]
+	(No symbol) [0x0x7ff6fb8eacb2]
+	(No symbol) [0x0x7ff6fb8e57c3]
+	(No symbol) [0x0x7ff6fb8e4889]
+	(No symbol) [0x0x7ff6fb836fd5]
+	GetHandleVerifier [0x0x7ff6fbd9306d+2972381]
+	GetHandleVerifier [0x0x7ff6fbd8d3bd+2948653]
+	GetHandleVerifier [0x0x7ff6fbdac19d+3075085]
+	GetHandleVerifier [0x0x7ff6fbaea76e+184798]
+	GetHandleVerifier [0x0x7ff6fbaf263f+217263]
+	(No symbol) [0x0x7ff6fb835fd1]
+	GetHandleVerifier [0x0x7ff6fbeb06d8+4141384]
+	BaseThreadInitThunk [0x0x7fffa57a7374+20]
+	RtlUserThreadStart [0x0x7fffa5adcc91+33]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEKOburger\AppData\Local\Programs\Python\Python312\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\testcase\test_calc.py", line 19, in test_calc
+    shiji1 = [self.get_text(calc_page, '加数1'), self.get_text(calc_page, '加数1错误消息'), self.get_text(calc_page, '加数2'), self.get_text(calc_page, '加数2错误消息'), self.get_text(calc_page, '和')]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\二阶段\selenium部分\unit_calc框架代码\common\page.py", line 393, in get_text
+    exit()
+  File "&lt;frozen _sitebuiltins&gt;", line 26, in __call__
+SystemExit: None
+
+    </pre>
+    </div>
+    </td>
+    <td align="right" width="28%">
+        <a hidden="hidden" href=""><img src="" height="200px" width="400px"/></a>
+    </td>
+</tr>
+
+<tr id='total_row' class="text-center info attribute" style='font-size:14px'>
+    <td width="28%">统计</td>
+    <td width="7%">12</td>
+    <td width="7%">0</td>
+    <td width="7%">0</td>
+    <td width="7%">12</td>
+    <td width="16%">通过率：0.00%</td>
+    <td width="28%"><a href="" target="_blank"></a></td>
+</tr>
+</table>
+
+<div id='ending'> </div>
+    <div style=" position:fixed;right:50px; bottom:30px; width:20px; height:20px;cursor:pointer">
+    <a href="#"><span class="glyphicon glyphicon-eject" style = "font-size:30px;" aria-hidden="true">
+    </span></a></div>
+    
+<script language="javascript" type="text/javascript">
+output_list = Array();
+// 修改按钮颜色显示错误问题
+$("button[id^='btn_pt']").addClass("btn btn-success");
+$("button[id^='btn_ft']").addClass("btn btn-danger");
+$("button[id^='btn_et']").addClass("btn btn-warning");
+/*level
+增加分类并调整，增加error按钮事件
+0:Pass    //pt none, ft hiddenRow, et hiddenRow
+1:Failed  //pt hiddenRow, ft none, et hiddenRow
+2:Error    //pt hiddenRow, ft hiddenRow, et none
+3:All     //pt none, ft none, et none
+4:Summary //all hiddenRow
+*/
+//add Error button event
+function showCase(level) {
+    trs = document.getElementsByTagName("tr");
+    for (var i = 0; i < trs.length; i++) {
+        tr = trs[i];
+        id = tr.id;
+        if (id.substr(0,2) == 'ft') {
+            if (level == 0 || level == 2 || level == 4 ) {
+                tr.className = 'hiddenRow';
+            }
+            else {
+                tr.className = '';
+            }
+        }
+        if (id.substr(0,2) == 'pt') {
+            if (level == 1 || level == 2 || level == 4) {
+                tr.className = 'hiddenRow';
+            }
+            else {
+                tr.className = '';
+            }
+        }
+        if (id.substr(0,2) == 'et') {
+            if (level == 0 || level == 1 || level == 4) {
+                tr.className = 'hiddenRow';
+            }
+            else {
+                tr.className = '';
+            }
+        }
+    }
+    //加入【展开】切换文字变化
+    detail_class=document.getElementsByClassName('detail');
+	//console.log(detail_class.length)
+	if (level == 3) {
+		for (var i = 0; i < detail_class.length; i++){
+			detail_class[i].innerHTML="收起"
+		}
+	}
+	else{
+			for (var i = 0; i < detail_class.length; i++){
+			detail_class[i].innerHTML="展开"
+		}
+	}
+}
+//add Error button event
+function showClassDetail(cid, count) {
+    var id_list = Array(count);
+    var toHide = 1;
+    for (var i = 0; i < count; i++) {
+        tid0 = 't' + cid.substr(1) + '_' + (i+1);
+        tid = 'f' + tid0;
+        tr = document.getElementById(tid);
+        if (!tr) {
+            tid = 'p' + tid0;
+            tr = document.getElementById(tid);
+        }
+        if (!tr) {
+            tid = 'e' + tid0;
+            tr = document.getElementById(tid);
+        }
+        id_list[i] = tid;
+        if (tr.className) {
+            toHide = 0;
+        }
+    }
+    for (var i = 0; i < count; i++) {
+        tid = id_list[i];
+        //修改点击无法收起的BUG，加入【展开】切换文字变化
+        if (toHide) {
+            document.getElementById(tid).className = 'hiddenRow';
+            document.getElementById(cid).innerText = "展开"
+        }
+        else {
+            document.getElementById(tid).className = '';
+            document.getElementById(cid).innerText = "收起"
+        }
+    }
+}
+function html_escape(s) {
+    s = s.replace(/&/g,'&');
+    s = s.replace(/</g,'<');
+    s = s.replace(/>/g,'>');
+    return s;
+}
+//添加圆饼图
+function drawCircle(canvasId, data_arr, color_arr, text_arr) {
+     var c = document.getElementById(canvasId);
+     var ctx = c.getContext("2d");
+     var radius = c.height / 2 - 20; //半径
+     var ox = radius + 20,
+         oy = radius + 20; //圆心
+     var width = 10,
+         height = 10; //图例宽和高
+     var posX = ox * 2 + 20,
+         posY = 30; //
+     var textX = posX + width + 5,
+         textY = posY + 10;
+     var startAngle = 0; //起始弧度
+     var endAngle = 0; //结束弧度
+     for (var i = 0; i < data_arr.length; i++) {
+         //绘制饼图
+         endAngle = endAngle + data_arr[i] * Math.PI * 2; //结束弧度
+         ctx.fillStyle = color_arr[i];
+         ctx.beginPath();
+         ctx.moveTo(ox, oy); //移动到到圆心
+         ctx.arc(ox, oy, radius, startAngle, endAngle, false);
+         ctx.closePath();
+         ctx.fill();
+         startAngle = endAngle; //设置起始弧度
+         //绘制比例图及文字
+         ctx.fillStyle = color_arr[i];
+         ctx.fillRect(posX, posY + 30 * i, width, height);
+         ctx.moveTo(posX, posY + 30 * i);
+         ctx.font = 'bold 15px 微软雅黑'; //斜体 30像素 微软雅黑字体
+         ctx.fillStyle = color_arr[i]; //"#000000";
+         var percent = text_arr[i] + "：" + (100 * data_arr[i]).toFixed(2) + " %";
+         ctx.fillText(percent, textX, textY + 30 * i);
+     }
+ }
+
+function init() {
+     var text_arr = ["通过", "失败", "错误"];
+     var color_arr = ["#5CB85C","#D2322D", "#F0AD4E"];
+     var data_arr = [0.0,0.0,1.0];
+     drawCircle("canvas_circle", data_arr, color_arr, text_arr);
+ }
+
+ window.onload = init;
+
+</script>
+</body>
+</html>
